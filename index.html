@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduBoard – Student Progress Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <nav class="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="EduBoard logo" class="logo"/>
+        <span>EduBoard</span>
+      </div>
+      <button class="sidebar-toggle" aria-label="Collapse sidebar" aria-expanded="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+      </button>
+      <ul class="nav-links" role="list">
+        <li><a class="active" href="#" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          Dashboard</a></li>
+        <li><a href="#subjects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4V6zm0 5h10v2H4v-2zm0 5h16v2H4v-2z"/></svg>
+          Subjects</a></li>
+        <li><a href="#attendance">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a9 9 0 00-9 9c0 3.87 2.46 7.16 5.88 8.37L9 23l3-3 3 3 .12-4.63A9.002 9.002 0 0012 1z"/></svg>
+          Attendance</a></li>
+        <li><a href="#profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z"/></svg>
+          Profile</a></li>
+        <li><a href="#settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.14,12.94a7.43,7.43,0,0,0,.05-.94,7.43,7.43,0,0,0-.05-.94l2.11-1.65a.5.5,0,0,0,.12-.64l-2-3.46a.5.5,0,0,0-.6-.22l-2.49,1a7.34,7.34,0,0,0-1.63-.94l-.38-2.65A.5.5,0,0,0,13.7,1H10.3a.5.5,0,0,0-.49.41L9.43,4.06a7.34,7.34,0,0,0-1.63.94l-2.49-1a.5.5,0,0,0-.6.22l-2,3.46a.5.5,0,0,0,.12.64L5.06,11.06a7.43,7.43,0,0,0-.05.94,7.43,7.43,0,0,0,.05.94L2.95,14.59a.5.5,0,0,0-.12.64l2,3.46a.5.5,0,0,0,.6.22l2.49-1a7.34,7.34,0,0,0,1.63.94l.38,2.65a.5.5,0,0,0,.49.41h3.4a.5.5,0,0,0,.49-.41l.38-2.65a7.34,7.34,0,0,0,1.63-.94l2.49,1a.5.5,0,0,0,.6-.22l2-3.46a.5.5,0,0,0-.12-.64ZM12,15.5A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z"/></svg>
+          Settings</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main -->
+    <main id="main" class="content" role="main">
+      <!-- Header -->
+      <header class="topbar" role="banner">
+        <button class="mobile-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+        </button>
+        <h1 class="title">Student Dashboard</h1>
+        <div class="spacer"></div>
+        <div class="top-actions">
+          <button class="icon-btn" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2 2 0 0 0 2-2H10a2 2 0 0 0 2 2zm6-6V11c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+          </button>
+          <div class="profile" id="profile">
+            <img src="assets/avatar.png" alt="Student avatar" />
+            <div class="meta">
+              <strong>Srinu Meesala</strong>
+              <span>Roll No: 22W65A0505</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Overview Cards -->
+      <section aria-labelledby="overview-heading" class="section">
+        <h2 id="overview-heading" class="section-title">Overview</h2>
+        <div class="cards">
+          <article class="card stat">
+            <h3>GPA</h3>
+            <p class="stat-number" aria-label="Current GPA">8.7</p>
+            <p class="muted">Last semester: 8.5</p>
+          </article>
+          <article class="card stat">
+            <h3>Attendance</h3>
+            <p class="stat-number" aria-label="Attendance percentage">92%</p>
+            <p class="muted">Target: ≥ 85%</p>
+          </article>
+          <article class="card stat">
+            <h3>Assignments Due</h3>
+            <p class="stat-number" aria-label="Assignments due">3</p>
+            <p class="muted">Next due: 02 Sep</p>
+          </article>
+          <article class="card stat">
+            <h3>Total Credits</h3>
+            <p class="stat-number" aria-label="Total credits">92</p>
+            <p class="muted">This term: 20</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Progress Table -->
+      <section aria-labelledby="progress-heading" class="section" id="subjects">
+        <h2 id="progress-heading" class="section-title">Subject Progress</h2>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <caption class="sr-only">Progress by subject with completion percentage</caption>
+            <thead>
+              <tr>
+                <th scope="col">Subject</th>
+                <th scope="col">Faculty</th>
+                <th scope="col">Completion</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Data Structures</th>
+                <td>Dr. krishna</td>
+                <td>
+                  <div class="progress" aria-label="Data Structures completion 76%">
+                    <span class="bar" style="--w: 76%"></span>
+                  </div>
+                </td>
+                <td><span class="badge good">On Track</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Machine Learning</th>
+                <td>Prof. Vasu rao</td>
+                <td>
+                  <div class="progress" aria-label="Machine Learning completion 62%">
+                    <span class="bar" style="--w: 62%"></span>
+                  </div>
+                </td>
+                <td><span class="badge warn">Attention</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Operating Systems</th>
+                <td>Dr. Vamsi reddy</td>
+                <td>
+                  <div class="progress" aria-label="Operating Systems completion 88%">
+                    <span class="bar" style="--w: 88%"></span>
+                  </div>
+                </td>
+                <td><span class="badge good">On Track</span></td>
+              </tr>
+              <tr>
+                <th scope="row">DBMS</th>
+                <td>Ms. Suchitra</td>
+                <td>
+                  <div class="progress" aria-label="DBMS completion 54%">
+                    <span class="bar" style="--w: 54%"></span>
+                  </div>
+                </td>
+                <td><span class="badge alert">Lagging</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Upcoming Deadlines -->
+      <section aria-labelledby="deadlines-heading" class="section">
+        <h2 id="deadlines-heading" class="section-title">Upcoming Deadlines</h2>
+        <ul class="deadlines" role="list">
+          <li class="deadline">
+            <div class="date-badge">
+              <span class="day">02</span>
+              <span class="mon">SEP</span>
+            </div>
+            <div class="details">
+              <strong>ML Mini Project Proposal</strong>
+              <span class="muted">Submit PDF on portal • 11:59 PM</span>
+            </div>
+            <span class="badge warn">High</span>
+          </li>
+          <li class="deadline">
+            <div class="date-badge">
+              <span class="day">05</span>
+              <span class="mon">SEP</span>
+            </div>
+            <div class="details">
+              <strong>OS Lab Assignment 3</strong>
+              <span class="muted">Upload code repo link</span>
+            </div>
+            <span class="badge good">Medium</span>
+          </li>
+          <li class="deadline">
+            <div class="date-badge">
+              <span class="day">12</span>
+              <span class="mon">SEP</span>
+            </div>
+            <div class="details">
+              <strong>DBMS Quiz 2</strong>
+              <span class="muted">Chapters 3–5 • 30 min</span>
+            </div>
+            <span class="badge alert">Low</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Attendance (compact) -->
+      <section aria-labelledby="attendance-heading" class="section" id="attendance">
+        <h2 id="attendance-heading" class="section-title">Attendance Snapshot</h2>
+        <div class="cards">
+          <article class="card attendance">
+            <h3>Overall</h3>
+            <div class="progress ring" role="img" aria-label="Overall attendance 92%">
+              <svg viewBox="0 0 36 36" aria-hidden="true">
+                <path class="bg" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+                <path class="fg" stroke-dasharray="92 100" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+              </svg>
+              <span>92%</span>
+            </div>
+          </article>
+          <article class="card attendance">
+            <h3>Last 30 days</h3>
+            <div class="progress ring" role="img" aria-label="Last 30 days attendance 95%">
+              <svg viewBox="0 0 36 36" aria-hidden="true">
+                <path class="bg" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+                <path class="fg" stroke-dasharray="95 100" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+              </svg>
+              <span>95%</span>
+            </div>
+          </article>
+          <article class="card attendance">
+            <h3>Current Term</h3>
+            <div class="progress ring" role="img" aria-label="Current term attendance 89%">
+              <svg viewBox="0 0 36 36" aria-hidden="true">
+                <path class="bg" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+                <path class="fg" stroke-dasharray="89 100" d="M18 2a16 16 0 1 1 0 32a16 16 0 1 1 0-32"/>
+              </svg>
+              <span>89%</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Profile -->
+      <section aria-labelledby="profile-heading" class="section" id="profile">
+        <h2 id="profile-heading" class="section-title">Student Profile</h2>
+        <article class="profile-card card">
+          <img src="assets/avatar.png" alt="Student portrait" class="profile-avatar" />
+          <div class="profile-grid">
+            <div><span class="label">Name</span><strong>Srinu Meesala</strong></div>
+            <div><span class="label">Roll No</span><strong>22W65A0505</strong></div>
+            <div><span class="label">Email</span><strong>meesalasrinu61@gmail.com</strong></div>
+            <div><span class="label">College</span><strong>svsc college</strong></div>
+            <div><span class="label">Department</span><strong>Computer Science & Engineering</strong></div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer" role="contentinfo">
+        <p>© <span id="year"></span> EduBoard • Demo UI</p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Accessibility & minor interactivity
+    const year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+
+    const mobileBtn = document.querySelector('.mobile-menu');
+    const sidebar = document.querySelector('.sidebar');
+    const toggle = document.querySelector('.sidebar-toggle');
+
+    function toggleSidebar() {
+      sidebar.classList.toggle('collapsed');
+    }
+    if (mobileBtn) mobileBtn.addEventListener('click', toggleSidebar);
+    if (toggle) toggle.addEventListener('click', toggleSidebar);
+  </script>
+</body>
+</html>
